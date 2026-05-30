@@ -1,4 +1,4 @@
-# Day 01 – Piscine Java
+# Java Module 01
 ### OOP/Collections
 
 *Takeaways: Today you will learn how to model the operation of various collections correctly, and create a full-scale money transfer application*

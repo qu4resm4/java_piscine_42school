@@ -1,4 +1,4 @@
-# Day 05 – Piscine Java
+# Java Module 05
 ### SQL/JDBC
 
 *Takeaways: Today you will use the key mechanisms to work with PostgreSQL DBMS via JDBC*

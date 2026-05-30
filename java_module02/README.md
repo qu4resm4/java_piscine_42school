@@ -1,4 +1,4 @@
-# Day 02 – Piscine Java
+# Java Module 02
 ### IO, Files
 
 *Takeways: Today you will learn how to use input/output in Java and implement programs to manipulate a file system*

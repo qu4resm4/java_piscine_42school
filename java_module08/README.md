@@ -1,4 +1,4 @@
-# Day 08 – Piscine Java
+# Java Module 08
 ### Spring
 
 *Takeaways: Today you will learn about enterprise-level Java development and the basics of the Spring framework*

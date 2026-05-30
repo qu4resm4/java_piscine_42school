@@ -1,4 +1,4 @@
-# Day 03 – Piscine Java
+# Java Module 03
 ### Threads
 
 *Takeaways: Today you will learn how to use basic multithreading mechanisms in Java*

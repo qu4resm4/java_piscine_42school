@@ -1,23 +1,18 @@
-
-# Archived and will no longer be updated.
-
-## Java Piscine for School 21 (Ecole 42), June 2021
+# Java Piscine for School 21 (Ecole 42), June 2021
 
 A 9-day long intensive course covering topics from Java Core (including, Reflection API, Collections, JDBC and Multi-Threading) to Spring & Sockets.
 
-Each repository contains day's subject and checklist.
-
-### Days (individual projects)
-* [Day 00: Structures and arrays](https://github.com/EMIR1HUB/Java-Piscine-42/tree/main/java_day00)
-* [Day 01: OOP and Collections](https://github.com/EMIR1HUB/Java-Piscine-42/tree/main/java_day01)
-* [Day 02: IO and Files](https://github.com/EMIR1HUB/Java-Piscine-42/tree/main/java_day02)
-* [Day 03: Threads](https://github.com/EMIR1HUB/Java-Piscine-42/tree/main/java_day03)
-* [Day 04: JAR](https://github.com/EMIR1HUB/Java-Piscine-42/tree/main/java_day04)
-* [Day 05: SQL and JDBC](https://github.com/EMIR1HUB/Java-Piscine-42/tree/main/java_day05)
-* [Day 06: JUnit and Mockito](https://github.com/EMIR1HUB/Java-Piscine-42/tree/main/java_day06)
-* [Day 07: Reflection](https://github.com/EMIR1HUB/Java-Piscine-42/tree/main/java_day07)
-* [Day 08: Spring](https://github.com/EMIR1HUB/Java-Piscine-42/tree/main/java_day08)
-* [Day 09: Sockets](https://github.com/EMIR1HUB/Java-Piscine-42/tree/main/java_day09)
+### Modules
+* [Module 00: Structures and arrays](./java_module00/README.md)
+* [Module 01: OOP and Collections](./java_module01/README.md)
+* [Module 02: IO and Files](./java_module02/README.md)
+* [Module 03: Threads](./java_module03/README.md)
+* [Module 04: JAR](./java_module04/README.md)
+* [Module 05: SQL and JDBC](./java_module05/README.md)
+* [Module 06: JUnit and Mockito](./java_module06/README.md)
+* [Module 07: Reflection](./java_module07/README.md)
+* [Module 08: Spring](./java_module08/README.md)
+* [Module 09: Sockets](./java_module09/README.md)
 
 ## License
 This repo and all its submodules are published under the terms of **[42 Unlicense](https://github.com/gcamerli/42unlicense)**.

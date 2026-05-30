@@ -1,4 +1,4 @@
-# Day 06 – Piscine Java
+# Java Module 06
 ### JUnit/Mockito
 
 *Takeaways: Today you will learn the basics of module and integration testing*

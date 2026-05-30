@@ -1,4 +1,4 @@
-# Day 09 – Piscine Java
+# Java Module 09
 ### Sockets
 
 *Takeaways: Today you will implement the basic mechanism of a client/server application based on Java—Sockets API*
