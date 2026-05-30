@@ -1,0 +1,33 @@
+# Facade - Фасад
+
+**Паттерн Фасад** — скрывает сложность системы путем сведения всех возможных
+внешних вызовов к одному объекту. Помещает вызов нескольких сложных объектов в один объект.
+
+**Вкратце** Как включить компьютер? Скажете: «Нажать кнопку включения». Это потому, что вы используете простой
+интерфейс,
+предоставляемый компьютером наружу. А внутри него происходит очень много процессов. Простой интерфейс для сложной
+подсистемы — это фасад.
+
+Для примера будем разрабатывать навигационную систему автомабиля. Перед поездкой водитель будет включать GPS,
+загружать данные о пробках, прокладывать путь и выключать после поездки. 
+
+За каждое описанное действие будет отвечать
+отдельный класс, кроме включения и выключения. В этом нам и поможет паттерн Фасад, в качестве фасада, у нас будет
+выступать класс
+GPSInterface, который будет за водителя выполнять однотипные действия:
+
+
+# Fachada - Fachada
+
+**O padrão Fachada** oculta a complexidade de um sistema consolidando todas as possíveis chamadas externas
+em um único objeto. Ele coloca chamadas para vários objetos complexos dentro de um único objeto.
+
+**Em resumo** Como você liga um computador? Você diz: "Aperte o botão liga/desliga". Isso porque você está usando uma interface simples
+fornecida externamente pelo computador. Mas, por baixo dos panos, muita coisa acontece. Uma interface simples para um subsistema complexo
+é uma fachada.
+
+Por exemplo, vamos desenvolver um sistema de navegação para carros. Antes de uma viagem, o motorista ligará o GPS,
+baixará os dados de tráfego, traçará uma rota e o desligará após a viagem.
+
+Uma classe separada será responsável por cada uma dessas ações,
+exceto ligar e desligar o GPS. O padrão Fachada nos ajudará com isso. A classe GPSInterface servirá como fachada, executando as seguintes ações em nome do motorista:
